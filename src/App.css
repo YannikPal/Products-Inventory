@@ -1,0 +1,124 @@
+*{
+  padding:0;
+  box-sizing:border-box;
+  margin:0;
+}
+
+body
+{
+  background:#eaeaea;
+}
+
+.container
+{
+  max-width:80%;
+  margin:0 auto;
+  height:100vh;
+}
+
+.card
+{
+  background:#fff;
+  width:40%;
+  margin:20px auto;
+  height:150px;
+  padding:5px;
+  box-shadow:0 5px 5px rgba(0,0,0,0.6);
+  border-radius:10px;
+}
+
+.product-id
+{
+  display:inline-block;
+  background:#6212ED;
+  color:#fff;
+  margin:5px;
+  padding:4px;
+  border-radius:4px;
+  
+}
+
+
+.product-details
+{
+  margin-top:25px;
+  display:flex;
+  justify-content:space-between;
+}
+.product-name
+{
+  margin-top:20px;
+  font-size:18pt;
+  margin-left:5px;
+}
+
+.product-price
+{
+  margin-left:5px;
+  font-size:16pt;
+  
+}
+
+.product-stock
+{
+  margin-right:5px;
+  font-size:16pt;
+}
+
+.products
+{
+  margin-top:0px;
+}
+
+.filter-controls
+{
+  margin-top:70px;
+  margin:50px 50px 0px 665px;
+}
+
+.products-total
+{
+  font-weight:bold;
+  margin-left:10px;
+  font-size:18pt;
+}
+
+.available
+{
+  color:#118847;
+}
+
+.unavailable
+{
+  color:#CF0F02;
+}
+
+.btn
+{
+  padding:10px 15px;;
+  width:95px;
+  border:none;
+  color:#fff;
+  border-radius:5px;
+  margin-left:5px;
+  letter-spacing:0.5px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.btn-all
+{
+background:#231400;
+
+}
+
+.btn-inStock
+{
+  background:#118847;
+}
+
+.btn-unavailable
+{
+  background:#CF0F02;
+  
+}
